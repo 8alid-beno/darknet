@@ -128,4 +128,6 @@ Use only verified onion URLs, double-checking them for legitimacy.
 Navigating the darknet requires a dedication to security and caution. By following this guide, you'll be well-prepared. Remember, engage in any market activities at your own risk, and *be aware of local laws and regulations*.
 Plase contribute and add stars to this repo.
 
-Update:  04 August
+
+
+Update:  Wednesday 13 August 2025
